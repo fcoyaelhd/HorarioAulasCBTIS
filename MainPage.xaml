@@ -1,0 +1,38 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="HorarioAulasCBTIS.MainPage"
+             Title="Mi Horario (CBTIS)">
+    <ContentPage.BackgroundColor>
+        <Color>#F0F0F0</Color>
+    </ContentPage.BackgroundColor>
+
+    <ScrollView>
+        <VerticalStackLayout Spacing="25" Padding="30,0" VerticalOptions="Center">
+
+            <Label Text="Bienvenido a tu Horario"
+                   FontSize="32"
+                   TextColor="#333333"
+                   HorizontalOptions="Center" />
+
+            <Label Text="Esta es tu pantalla principal. Toca el botón para cargar la vista de la semana."
+                   FontSize="18"
+                   HorizontalOptions="Center"
+                   HorizontalTextAlignment="Center" />
+
+            <Button x:Name="CounterBtn"
+                    Text="Ver Horario Semanal"
+                    Clicked="OnCounterClicked"
+                    HorizontalOptions="Fill"
+                    BackgroundColor="#007ACC"
+                    TextColor="White"
+                    CornerRadius="8"/>
+
+            <Label x:Name="StatusLabel"
+                   Text="Presiona el botón de arriba."
+                   HorizontalOptions="Center"
+                   FontSize="14"/>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
